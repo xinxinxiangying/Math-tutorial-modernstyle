@@ -4,6 +4,16 @@
 
 每册主交付均为单文件自包含 HTML：数学公式已由 KaTeX 预渲染，KaTeX 字体以 WOFF2 base64 内嵌，无外部资源依赖；可直接用浏览器离线打开，也可在浏览器中打印为 PDF（A4 打印样式已内置）。同时保留合并 Markdown 源稿、分章 `src/`、校订说明、自动校验与构建报告。
 
+## 在线阅读（GitHub Pages）
+
+仓库根目录提供静态入口页 `index.html`（另有空文件 `.nojekyll` 关闭 Jekyll 处理，确保 HTML 原样提供）。在 GitHub 仓库中打开 **Settings → Pages**，将 **Build and deployment → Source** 选为 **Deploy from a branch**，分支选 `main`、目录选 `/ (root)`，保存后访问：
+
+```text
+https://xinxinxiangying.github.io/Math-tutorial-modernstyle/
+```
+
+入口页可点击进入七册排版好的教程。直接点击 GitHub 仓库中的 `.html` 文件只显示源码，这是 GitHub 的默认安全行为；请通过 Pages 地址或下载到本地后打开。
+
 ## 七册成品
 
 | 册 | 书名 | HTML 成品 | 源稿 | 校订说明 |

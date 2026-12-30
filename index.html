@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>分析的基本结构 · 布尔巴基风格数学教程</title>
+<style>
+  :root { --ink:#172432; --muted:#66717f; --accent:#6d2a2a; --line:#d9ddd9; --paper:#fffdf9; }
+  * { box-sizing: border-box; }
+  html { font-size: 16px; }
+  body {
+    margin: 0; background: #eeeae2; color: var(--ink);
+    font-family: "Noto Serif CJK SC", "Source Han Serif SC", "Songti SC", "STSong", "SimSun", serif;
+    line-height: 1.85;
+  }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 54px 24px 44px; }
+  header { border-top: 3px solid var(--accent); border-bottom: 1px solid var(--line); padding: 30px 0 28px; margin-bottom: 28px; }
+  .kicker { color: var(--accent); letter-spacing: .34em; font-size: 13px; font-weight: 700; }
+  h1 { margin: 10px 0 8px; font-size: clamp(30px, 6vw, 48px); line-height: 1.3; letter-spacing: .05em; }
+  .sub { color: var(--muted); margin: 0; letter-spacing: .08em; }
+  .lead { max-width: 780px; margin: 24px 0 30px; }
+  .lead p { margin: .5em 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 16px; }
+  .card {
+    background: var(--paper); border: 1px solid var(--line); border-left: 4px solid var(--accent);
+    border-radius: 4px; padding: 18px 20px 16px; box-shadow: 0 2px 10px rgba(30,30,30,.04);
+  }
+  .num { color: var(--accent); font-size: 12px; letter-spacing: .18em; font-weight: 700; }
+  .card h2 { margin: 4px 0 6px; font-size: 21px; line-height: 1.4; }
+  .card p { color: var(--muted); font-size: 13.5px; margin: 0 0 14px; }
+  .card a { color: var(--accent); text-decoration: none; font-weight: 700; }
+  .card a:hover { text-decoration: underline; }
+  .download { display: inline-block; margin-right: 16px; color: #6d2a2a; }
+  .meta { margin-top: 32px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; }
+  .meta a { color: var(--accent); }
+  .note { background: #faf7f2; border-left: 3px solid #a88e7a; padding: 12px 16px; margin: 28px 0; font-size: 13.5px; color: #4d473f; }
+  footer { margin-top: 34px; text-align: center; color: #7b848b; font-size: 12px; }
+  @media print { body { background: #fff; } .wrap { max-width: none; padding: 0; } .card { break-inside: avoid; box-shadow: none; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="kicker">ÉLÉMENTS DE MATHÉMATIQUE · 现代重构</div>
+    <h1>分析的基本结构</h1>
+    <p class="sub">一套布尔巴基风格的现代数学教程 · 全七册</p>
+  </header>
+
+  <div class="lead">
+    <p>本教程向尼古拉·布尔巴基（Nicolas Bourbaki）的《数学原本》致敬：以代数、序、拓扑三种母结构为骨架，按“集合论 → 代数 → 拓扑 → 单实变函数 → 测度与积分 → 拓扑向量空间 → 代数拓扑”的路径重新组织本科高年级至初级硕士层次的现代数学。</p>
+    <p>每册均为自包含 HTML：定理、定义按节连续编号，数学公式已由 KaTeX 预渲染，字体已内嵌，可直接离线阅读，也可用浏览器打印为 PDF。</p>
+  </div>
+
+  <div class="note">
+    这是 <strong>GitHub Pages 渲染入口</strong>。直接点击 GitHub 仓库里的 <code>.html</code> 文件只会看到源码；请从下面的链接进入实际排版的教程页面，或把这个站点当作电子书阅读。
+  </div>
+
+  <div class="grid">
+    <article class="card">
+      <div class="num">VOLUME I</div>
+      <h2>第一册　集合、关系与序</h2>
+      <p>一阶逻辑与 ZF 公理、关系与函数、序数、基数、实数构造、泛性质与范畴语言。</p>
+      <a href="第一册-集合关系与序/第一册-集合关系与序.html">打开阅读 →</a>
+    </article>
+    <article class="card">
+      <div class="num">VOLUME II</div>
+      <h2>第二册　代数结构</h2>
+      <p>群、环与多项式、模与线性空间、域扩张、张量积、对称代数与外代数初步。</p>
+      <a href="第二册-代数结构/第二册-代数结构.html">打开阅读 →</a>
+    </article>
+    <article class="card">
+      <div class="num">VOLUME III</div>
+      <h2>第三册　拓扑结构</h2>
+      <p>拓扑空间与连续映射、滤子与分离公理、紧致性、连通性、一致结构与完备化。</p>
+      <a href="第三册-拓扑结构/第三册-拓扑结构.html">打开阅读 →</a>
+    </article>
+    <article class="card">
+      <div class="num">VOLUME IV</div>
+      <h2>第四册　单实变函数</h2>
+      <p>极限与连续、导数与局部线性化、中值定理、Taylor 公式与凸性、一致收敛与逼近。</p>
+      <a href="第四册-单实变函数/第四册-单实变函数.html">打开阅读 →</a>
+    </article>
+    <article class="card">
+      <div class="num">VOLUME V</div>
+      <h2>第五册　积分与测度</h2>
+      <p>Riemann–Stieltjes 积分、σ-代数与 Lebesgue 测度、可测函数与积分、Lp 空间。</p>
+      <a href="第五册-积分与测度/第五册-积分与测度.html">打开阅读 →</a>
+    </article>
+    <article class="card">
+      <div class="num">VOLUME VI</div>
+      <h2>第六册　拓扑向量空间与函数空间</h2>
+      <p>局部凸空间、Hahn–Banach、Banach 空间、Hilbert 空间、紧算子与谱论初步。</p>
+      <a href="第六册-拓扑向量空间与函数空间/第六册-拓扑向量空间与函数空间.html">打开阅读 →</a>
+    </article>
+    <article class="card">
+      <div class="num">VOLUME VII</div>
+      <h2>第七册　代数拓扑初步</h2>
+      <p>同伦与基本群、覆叠空间、van Kampen、单纯同调、Euler–Poincaré 与不动点定理。</p>
+      <a href="第七册-代数拓扑初步/第七册-代数拓扑初步.html">打开阅读 →</a>
+    </article>
+  </div>
+
+  <div class="meta">
+    <span class="download"><a href="README.md">项目说明 README</a></span>
+    <span class="download"><a href="https://github.com/xinxinxiangying/Math-tutorial-modernstyle">GitHub 仓库</a></span>
+    <br>
+    全七册共 725 个编号定理/定义环境、15,724 处预渲染公式。每册附术语表、结果摘要与符号索引。
+  </div>
+  <footer>分析的基本结构 · 布尔巴基风格现代数学教程 · 校订稿</footer>
+</div>
+</body>
+</html>
