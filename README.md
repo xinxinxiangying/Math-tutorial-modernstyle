@@ -7,7 +7,7 @@
 ## 在线阅读（GitHub Pages）
 
 
-https://xinxinxiangying.github.io/Math-tutorial-modernstyle/```
+https://xinxinxiangying.github.io/Math-tutorial-modernstyle/
 
 入口页可点击进入七册排版好的教程。
 
