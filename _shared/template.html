@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{SERIES}} · {{TITLE}} {{TITLE_MAIN}}</title>
+<meta name="author" content="分析的基本结构教程编写组">
+<meta name="description" content="{{DESCRIPTION}}">
+{{KATEX_CSS}}
+{{CSS}}
+</head>
+<body>
+<div class="book">
+  <header class="cover" id="cover">
+    <div class="cover-rule"></div>
+    <div class="cover-series">{{SERIES}}</div>
+    <div class="cover-series-sub">{{SERIES_SUB}}</div>
+    <div class="cover-emblem" aria-hidden="true">∀ ∃ ∈ ⊆</div>
+    <div class="cover-volume">{{TITLE}}</div>
+    <h1 class="cover-title">{{TITLE_MAIN}}</h1>
+    <div class="cover-sub">{{SUBTITLE}}</div>
+    <div class="cover-bottom">
+      <div class="cover-edition">{{EDITION}}</div>
+      <div class="cover-date">{{DATE}}</div>
+    </div>
+    <div class="cover-rule bottom"></div>
+  </header>
+
+  {{TOC}}
+
+  <main id="content">
+{{CONTENT}}
+  </main>
+  <footer class="colophon">
+    <div class="colophon-rule"></div>
+    <p>{{SERIES}} · {{TITLE}}　{{TITLE_MAIN}}</p>
+    <p>{{EDITION}}　·　{{DATE}}　·　内部教学稿</p>
+    <p class="colophon-note">本文件为静态离线版：数学公式已由 KaTeX 预渲染，字体已内嵌，可直接用浏览器打开或打印为 PDF。</p>
+  </footer>
+</div>
+</body>
+</html>

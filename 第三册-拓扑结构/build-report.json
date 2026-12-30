@@ -1,0 +1,280 @@
+{
+  "volume": "第三册-拓扑结构",
+  "parts": [
+    "00-front.md",
+    "01-chapter1.md",
+    "02-chapter2.md",
+    "03-chapter3.md",
+    "04-chapter4.md",
+    "05-chapter5.md",
+    "06-appendix.md"
+  ],
+  "math_formulas": 2516,
+  "display_formulas": 69,
+  "headings": 52,
+  "cjk_characters": 17604,
+  "plain_text_characters": 38168,
+  "html_bytes": 2595026,
+  "toc_entries": [
+    {
+      "level": 1,
+      "id": "sec-1",
+      "title": "导言"
+    },
+    {
+      "level": 2,
+      "id": "sec-2",
+      "title": "从开集出发"
+    },
+    {
+      "level": 2,
+      "id": "sec-3",
+      "title": "本册导读"
+    },
+    {
+      "level": 2,
+      "id": "sec-4",
+      "title": "阅读约定"
+    },
+    {
+      "level": 1,
+      "id": "sec-5",
+      "title": "第 1 章　拓扑空间与连续映射"
+    },
+    {
+      "level": 2,
+      "id": "sec-6",
+      "title": "1.1 拓扑与基本例子"
+    },
+    {
+      "level": 2,
+      "id": "sec-7",
+      "title": "1.2 基、子基与邻域"
+    },
+    {
+      "level": 2,
+      "id": "sec-8",
+      "title": "1.3 闭集、闭包与内部"
+    },
+    {
+      "level": 2,
+      "id": "sec-9",
+      "title": "1.4 连续映射与同胚"
+    },
+    {
+      "level": 2,
+      "id": "sec-10",
+      "title": "1.5 子空间、积与商"
+    },
+    {
+      "level": 2,
+      "id": "sec-11",
+      "title": "1.6 初拓扑与终拓扑"
+    },
+    {
+      "level": 2,
+      "id": "sec-12",
+      "title": "本章要点"
+    },
+    {
+      "level": 1,
+      "id": "sec-13",
+      "title": "第 2 章　收敛、滤子与分离公理"
+    },
+    {
+      "level": 2,
+      "id": "sec-14",
+      "title": "2.1 序列收敛及其局限"
+    },
+    {
+      "level": 2,
+      "id": "sec-15",
+      "title": "2.2 滤子"
+    },
+    {
+      "level": 2,
+      "id": "sec-16",
+      "title": "2.3 分离公理"
+    },
+    {
+      "level": 2,
+      "id": "sec-17",
+      "title": "2.4 Urysohn 引理、Tietze 延拓与度量化"
+    },
+    {
+      "level": 2,
+      "id": "sec-18",
+      "title": "本章要点"
+    },
+    {
+      "level": 1,
+      "id": "sec-19",
+      "title": "第 3 章　紧致性"
+    },
+    {
+      "level": 2,
+      "id": "sec-20",
+      "title": "3.1 开覆盖与紧致性"
+    },
+    {
+      "level": 2,
+      "id": "sec-21",
+      "title": "3.2 闭集、有限交性质与超滤子"
+    },
+    {
+      "level": 2,
+      "id": "sec-22",
+      "title": "3.3 连续像与紧 Hausdorff 空间"
+    },
+    {
+      "level": 2,
+      "id": "sec-23",
+      "title": "3.4 管状引理与 Tychonoff 定理"
+    },
+    {
+      "level": 2,
+      "id": "sec-24",
+      "title": "3.5 局部紧致与单点紧化"
+    },
+    {
+      "level": 2,
+      "id": "sec-25",
+      "title": "3.6 紧致度量空间"
+    },
+    {
+      "level": 2,
+      "id": "sec-26",
+      "title": "本章要点"
+    },
+    {
+      "level": 1,
+      "id": "sec-27",
+      "title": "第 4 章　连通性"
+    },
+    {
+      "level": 2,
+      "id": "sec-28",
+      "title": "4.1 连通空间"
+    },
+    {
+      "level": 2,
+      "id": "sec-29",
+      "title": "4.2 连通分支与局部连通"
+    },
+    {
+      "level": 2,
+      "id": "sec-30",
+      "title": "4.3 道路连通与拓扑学家的正弦曲线"
+    },
+    {
+      "level": 2,
+      "id": "sec-31",
+      "title": "4.4 连通性的积与商"
+    },
+    {
+      "level": 2,
+      "id": "sec-32",
+      "title": "本章要点"
+    },
+    {
+      "level": 1,
+      "id": "sec-33",
+      "title": "第 5 章　一致结构与度量空间"
+    },
+    {
+      "level": 2,
+      "id": "sec-34",
+      "title": "5.1 度量空间中的一致连续性"
+    },
+    {
+      "level": 2,
+      "id": "sec-35",
+      "title": "5.2 一致空间初步"
+    },
+    {
+      "level": 2,
+      "id": "sec-36",
+      "title": "5.3 度量空间的完备化"
+    },
+    {
+      "level": 2,
+      "id": "sec-37",
+      "title": "5.4 Baire 范畴定理"
+    },
+    {
+      "level": 2,
+      "id": "sec-38",
+      "title": "5.5 函数空间中的一致收敛与 Arzelà–Ascoli 定理"
+    },
+    {
+      "level": 2,
+      "id": "sec-39",
+      "title": "本章要点"
+    },
+    {
+      "level": 1,
+      "id": "sec-40",
+      "title": "附录 A　术语表"
+    },
+    {
+      "level": 2,
+      "id": "sec-41",
+      "title": "A.1 拓扑空间与连续映射"
+    },
+    {
+      "level": 2,
+      "id": "sec-42",
+      "title": "A.2 收敛、滤子与分离公理"
+    },
+    {
+      "level": 2,
+      "id": "sec-43",
+      "title": "A.3 紧致性"
+    },
+    {
+      "level": 2,
+      "id": "sec-44",
+      "title": "A.4 连通性"
+    },
+    {
+      "level": 2,
+      "id": "sec-45",
+      "title": "A.5 一致结构、完备化与函数空间"
+    },
+    {
+      "level": 1,
+      "id": "sec-46",
+      "title": "附录 B　结果摘要"
+    },
+    {
+      "level": 2,
+      "id": "sec-47",
+      "title": "B.1 第 1 章"
+    },
+    {
+      "level": 2,
+      "id": "sec-48",
+      "title": "B.2 第 2 章"
+    },
+    {
+      "level": 2,
+      "id": "sec-49",
+      "title": "B.3 第 3 章"
+    },
+    {
+      "level": 2,
+      "id": "sec-50",
+      "title": "B.4 第 4 章"
+    },
+    {
+      "level": 2,
+      "id": "sec-51",
+      "title": "B.5 第 5 章"
+    },
+    {
+      "level": 1,
+      "id": "sec-52",
+      "title": "附录 C　符号索引"
+    }
+  ]
+}

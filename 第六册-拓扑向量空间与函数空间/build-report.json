@@ -1,0 +1,210 @@
+{
+  "volume": "第六册-拓扑向量空间与函数空间",
+  "parts": [
+    "00-front.md",
+    "01-chapter1.md",
+    "02-chapter2.md",
+    "03-chapter3.md",
+    "04-chapter4.md",
+    "05-chapter5.md",
+    "06-appendix.md"
+  ],
+  "math_formulas": 2564,
+  "display_formulas": 196,
+  "headings": 38,
+  "cjk_characters": 17178,
+  "plain_text_characters": 44951,
+  "html_bytes": 3174059,
+  "toc_entries": [
+    {
+      "level": 1,
+      "id": "sec-1",
+      "title": "导言"
+    },
+    {
+      "level": 2,
+      "id": "sec-2",
+      "title": "本册导读"
+    },
+    {
+      "level": 2,
+      "id": "sec-3",
+      "title": "阅读约定"
+    },
+    {
+      "level": 1,
+      "id": "sec-4",
+      "title": "第 1 章　拓扑向量空间与局部凸空间"
+    },
+    {
+      "level": 2,
+      "id": "sec-5",
+      "title": "1.1 拓扑向量空间的基本概念"
+    },
+    {
+      "level": 2,
+      "id": "sec-6",
+      "title": "1.2 半范数、局部凸性与 Fréchet 空间"
+    },
+    {
+      "level": 2,
+      "id": "sec-7",
+      "title": "1.3 有限维拓扑向量空间"
+    },
+    {
+      "level": 2,
+      "id": "sec-8",
+      "title": "1.4 商空间与完备性"
+    },
+    {
+      "level": 2,
+      "id": "sec-9",
+      "title": "本章要点"
+    },
+    {
+      "level": 1,
+      "id": "sec-10",
+      "title": "第 2 章　Hahn–Banach 定理与线性算子的三条基本定理"
+    },
+    {
+      "level": 2,
+      "id": "sec-11",
+      "title": "2.1 Hahn–Banach 延拓定理"
+    },
+    {
+      "level": 2,
+      "id": "sec-12",
+      "title": "2.2 Banach–Steinhaus 一致有界原理"
+    },
+    {
+      "level": 2,
+      "id": "sec-13",
+      "title": "2.3 开映射定理与闭图像定理"
+    },
+    {
+      "level": 2,
+      "id": "sec-14",
+      "title": "2.4 对偶空间与弱拓扑初步"
+    },
+    {
+      "level": 2,
+      "id": "sec-15",
+      "title": "本章要点"
+    },
+    {
+      "level": 1,
+      "id": "sec-16",
+      "title": "第 3 章　Banach 空间与经典函数空间"
+    },
+    {
+      "level": 2,
+      "id": "sec-17",
+      "title": "3.1 序列空间"
+    },
+    {
+      "level": 2,
+      "id": "sec-18",
+      "title": "3.2 有界线性算子与算子范数"
+    },
+    {
+      "level": 2,
+      "id": "sec-19",
+      "title": "3.3 经典函数空间：C(K) 与 Lp"
+    },
+    {
+      "level": 2,
+      "id": "sec-20",
+      "title": "3.4 对偶空间初步"
+    },
+    {
+      "level": 2,
+      "id": "sec-21",
+      "title": "3.5 紧性：Arzelà–Ascoli 定理与紧算子"
+    },
+    {
+      "level": 2,
+      "id": "sec-22",
+      "title": "本章要点"
+    },
+    {
+      "level": 1,
+      "id": "sec-23",
+      "title": "第 4 章　Hilbert 空间"
+    },
+    {
+      "level": 2,
+      "id": "sec-24",
+      "title": "4.1 内积与正交"
+    },
+    {
+      "level": 2,
+      "id": "sec-25",
+      "title": "4.2 投影定理与正交分解"
+    },
+    {
+      "level": 2,
+      "id": "sec-26",
+      "title": "4.3 标准正交集与正交基"
+    },
+    {
+      "level": 2,
+      "id": "sec-27",
+      "title": "4.4 Riesz 表示定理与伴随算子"
+    },
+    {
+      "level": 2,
+      "id": "sec-28",
+      "title": "4.5 紧自伴算子的谱定理与 Hilbert–Schmidt 算子"
+    },
+    {
+      "level": 2,
+      "id": "sec-29",
+      "title": "本章要点"
+    },
+    {
+      "level": 1,
+      "id": "sec-30",
+      "title": "第 5 章　谱论初步"
+    },
+    {
+      "level": 2,
+      "id": "sec-31",
+      "title": "5.1 Banach 代数、谱与预解式"
+    },
+    {
+      "level": 2,
+      "id": "sec-32",
+      "title": "5.2 预解式恒等式与谱映射"
+    },
+    {
+      "level": 2,
+      "id": "sec-33",
+      "title": "5.3 紧算子的谱性质"
+    },
+    {
+      "level": 2,
+      "id": "sec-34",
+      "title": "5.4 函数演算选读"
+    },
+    {
+      "level": 2,
+      "id": "sec-35",
+      "title": "本章要点"
+    },
+    {
+      "level": 1,
+      "id": "sec-36",
+      "title": "附录 A　术语表"
+    },
+    {
+      "level": 1,
+      "id": "sec-37",
+      "title": "附录 B　结果摘要"
+    },
+    {
+      "level": 1,
+      "id": "sec-38",
+      "title": "附录 C　符号索引"
+    }
+  ]
+}
